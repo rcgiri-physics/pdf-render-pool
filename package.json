@@ -56,6 +56,6 @@
   "homepage": "https://rcgiri-physics.github.io/pdf-render-pool/",
   "type": "commonjs",
   "devDependencies": {
-    "puppeteer": "^25.13.0"
+    "puppeteer": "^26.0.0"
   }
 }
